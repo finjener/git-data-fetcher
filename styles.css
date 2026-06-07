@@ -1,0 +1,14 @@
+/* Git Data Fetcher styles */
+
+.git-data-fetcher-status {
+    color: var(--text-muted);
+    font-size: 0.85em;
+}
+
+.git-data-fetcher-success {
+    color: var(--text-success);
+}
+
+.git-data-fetcher-error {
+    color: var(--text-error);
+}

@@ -1,0 +1,10 @@
+{
+    "id": "git-data-fetcher",
+    "name": "Git Data Fetcher",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Fetch repository and profile data from GitHub/GitLab APIs to auto-fill note properties",
+    "author": "fs1",
+    "authorUrl": "",
+    "isDesktopOnly": false
+}
